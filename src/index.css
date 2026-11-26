@@ -1,0 +1,31 @@
+:root {
+  color-scheme: light;
+  font: 15px/1.5 Inter, system-ui, sans-serif;
+  color: #171717;
+  background: #fff;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 64px 24px;
+  text-align: center;
+}
+
+h1 {
+  font-size: 24px;
+  font-weight: 400;
+}
+
+p {
+  margin-top: 8px;
+  color: #666;
+}
